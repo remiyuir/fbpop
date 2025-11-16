@@ -1,0 +1,1254 @@
+html { 
+    touch-action: manipulation;
+} 
+
+body { 
+    background: #fff; 
+    color: #1c1e21; 
+    direction: ltr; 
+    line-height: 1.34; 
+    margin: 0; 
+    padding: 0; 
+    unicode-bidi: embed;
+} 
+
+body { 
+    font-family: Helvetica,Arial,sans-serif; 
+    font-size: 12px;
+} 
+
+body { 
+    overflow-y: scroll;
+} 
+
+._4-u5 { 
+    background-color: #e9ebee;
+} 
+
+._li._li._li { 
+    overflow: initial;
+} 
+
+#facebook ._-kb div { 
+    font-family: inherit;
+} 
+
+.hidden_elem  { 
+    display: none!important;
+} 
+
+._9hsw { 
+    align-items: center; 
+    background-color: #fff; 
+    display: flex; 
+    height: 56px; 
+    justify-content: space-between; 
+    padding: 0 16px;
+} 
+
+.uiContextualLayerParent { 
+    position: relative;
+} 
+
+#globalContainer { 
+    margin: 0 auto; 
+    position: relative;
+} 
+
+.fbx #globalContainer  { 
+    width: 981px;
+} 
+
+.sp_5ydWJvC2g0d { 
+    background-image: url(./images/c8mnsqEjOv3.png); 
+    background-size: auto; 
+    background-repeat: no-repeat; 
+    display: inline-block; 
+    height: 112px; 
+    width: 112px;
+} 
+
+i.img { 
+    -ms-high-contrast-adjust: none;
+} 
+
+._9hsw ._9hsx  { 
+    background-size: 100%; 
+    height: 40px!important; 
+    width: 40px!important;
+} 
+
+.sp_5ydWJvC2g0d.sx_ee4665 { 
+    background-position: 0 0;
+} 
+
+._5lxr { 
+    margin: 8px -7px 8px 0;
+} 
+
+.fb_content { 
+    min-height: 640px; 
+    padding-bottom: 20px;
+} 
+
+.fbx .fb_content  { 
+    padding-bottom: 0;
+} 
+
+#content { 
+    margin: 0; 
+    outline: none; 
+    padding: 0; 
+    width: auto;
+} 
+
+.clearfix:after { 
+    clear: both; 
+    content: "."; 
+    display: block; 
+    font-size: 0; 
+    height: 0; 
+    line-height: 0; 
+    visibility: hidden;
+} 
+
+._48gf { 
+    bottom: 0; 
+    left: 0; 
+    max-height: 28px; 
+    pointer-events: none; 
+    position: fixed; 
+    right: 0; 
+    z-index: 300;
+} 
+
+.fbDockWrapper { 
+    margin: 0 15px;
+} 
+
+.fbDockWrapperRight { 
+    left: auto;
+} 
+
+.chrome ._48gf  { 
+    transform: translateZ(0);
+} 
+
+._2xwp { 
+    border-radius: 4px; 
+    bottom: 30px; 
+    left: 30px; 
+    margin: 0; 
+    opacity: .96; 
+    position: fixed; 
+    width: 245px; 
+    z-index: 401;
+} 
+
+._6a { 
+    display: inline-block;
+} 
+
+._6b { 
+    vertical-align: middle;
+} 
+
+.UIFullPage_Container { 
+    margin: 0 auto; 
+    padding: 20px 12px 0; 
+    width: 940px;
+} 
+
+#pageFooter { 
+    color: #737373; 
+    margin: 0 auto; 
+    width: 980px;
+} 
+
+.fbx #pageFooter  { 
+    margin: auto; 
+    width: auto;
+} 
+
+.fbDock { 
+    font-size: 12px; 
+    line-height: 16px;
+} 
+
+a { 
+    color: #385898; 
+    cursor: pointer; 
+    text-decoration: none;
+} 
+
+._5lxs { 
+    outline: none; 
+    padding: 5px 4px;
+} 
+
+a._p { 
+    display: block;
+} 
+
+#facebook ._-kb a { 
+    font-family: inherit;
+} 
+
+a:hover { 
+    text-decoration: underline;
+} 
+
+#contentCurve { 
+    border-bottom: 1px solid #dddfe2; 
+    font-size: 1px; 
+    height: 8px; 
+    margin-bottom: 8px;
+} 
+
+.mvl { 
+    margin-top: 20px; 
+    margin-bottom: 20px;
+} 
+
+#pageFooter .copyright  { 
+    font-size: 11px;
+} 
+
+._48gf .nubContainer  { 
+    pointer-events: auto;
+} 
+
+.fbDock .rNubContainer  { 
+    float: right;
+} 
+
+ul { 
+    list-style-type: none; 
+    margin: 0; 
+    padding: 0;
+} 
+
+._50d1 { 
+    list-style: none;
+} 
+
+._5lxt,._6qfu { 
+    background-image: url(./images/meUJA3YuHX5.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: -17px -50px; 
+    display: block; 
+    height: 16px; 
+    opacity: .6; 
+    overflow: hidden; 
+    text-indent: -999px; 
+    white-space: nowrap; 
+    width: 16px;
+} 
+
+._5lxs:hover ._5lxt, ._5lxs:hover ._6qfu { 
+    background-image: url(./images/meUJA3YuHX5.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: -17px -50px; 
+    opacity: .8;
+} 
+
+.ptm { 
+    padding-top: 10px;
+} 
+
+.mtl { 
+    margin-top: 20px;
+} 
+
+.uiBoxWhite { 
+    background-color: #fff; 
+    border: 1px solid #ccc;
+} 
+
+.uiInterstitial { 
+    border-radius: 4px; 
+    margin-left: auto; 
+    margin-right: auto;
+} 
+
+.uiInterstitialLarge { 
+    width: 555px;
+} 
+
+._1v_x { 
+    margin-bottom: 10px;
+} 
+
+._8it_ .uiInterstitial  { 
+    border: none; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 4px #0000001a; 
+    box-sizing: border-box; 
+    overflow: hidden; 
+    padding: 0; 
+    width: 500px;
+} 
+
+#pageFooter .pageFooterLinkList  { 
+    line-height: 1.6; 
+    margin-left: -20px;
+} 
+
+.rNubContainer ._50-v  { 
+    margin-left: 12px;
+} 
+
+._50-v,.fbDock .nubContainer > div  { 
+    float: left; 
+    position: relative;
+} 
+
+.fbDock .nubContainer > div  { 
+    float: left; 
+    position: relative;
+} 
+
+.uiHeaderBottomBorder { 
+    border-bottom: 1px solid #aaa; 
+    padding-bottom: .5em;
+} 
+
+.uiHeaderPage { 
+    padding: 6px 0 16px;
+} 
+
+.mts { 
+    margin-top: 5px;
+} 
+
+.mhl { 
+    margin-left: 20px; 
+    margin-right: 20px;
+} 
+
+.uiInterstitial .interstitialHeader  { 
+    border-color: #ccc; 
+    padding-bottom: .5em;
+} 
+
+._8it_ .uiHeaderBottomBorder  { 
+    border: none;
+} 
+
+._8it_ .uiInterstitial .interstitialHeader  { 
+    border-bottom: 1px solid rgba(0,0,0,.1); 
+    margin: 0; 
+    padding: 18px 16px;
+} 
+
+.phl { 
+    padding-left: 20px; 
+    padding-right: 20px;
+} 
+
+.uiInterstitialContent { 
+    margin-bottom: 15px;
+} 
+
+._8it_ .uiInterstitialContent  { 
+    margin-bottom: 0; 
+    padding: 16px 16px 0;
+} 
+
+._4ki > li  { 
+    border-width: 0 0 0 1px; 
+    display: inline-block;
+} 
+
+._509- > li  { 
+    vertical-align: top;
+} 
+
+.uiList > li:first-child  { 
+    border-width: 0;
+} 
+
+._4ki._703 > li  { 
+    padding-left: 20px; 
+    padding-right: 20px;
+} 
+
+._4ki._6-i > li  { 
+    padding-right: 0;
+} 
+
+#facebook ._-kb span { 
+    font-family: inherit;
+} 
+
+.fsm { 
+    font-size: 12px;
+} 
+
+.fwn { 
+    font-weight: 400;
+} 
+
+.fcg { 
+    color: #90949c;
+} 
+
+.fbNubButton { 
+    background: #f5f6f7 url(./images/D47CF9k_yA8.png) repeat-x 0 -58px; 
+    border: 1px solid rgba(29,49,91,.3); 
+    border-width: 1px 0 0; 
+    box-sizing: border-box; 
+    color: #373737; 
+    display: block; 
+    font-weight: 700; 
+    height: 29px; 
+    outline: none; 
+    padding: 6px 4px 5px; 
+    position: relative; 
+    z-index: 1;
+} 
+
+.fbNubButton { 
+    background-clip: padding-box;
+} 
+
+._rz3._ur5 .fbNubButton  { 
+    display: none;
+} 
+
+.fbNubButton:before,.fbNubButton:after { 
+    content: ""; 
+    height: 28px; 
+    position: absolute; 
+    top: -1px; 
+    width: 4px;
+} 
+
+.fbNubButton:before { 
+    background-image: url(./images/ZgJHLf6K8Gr.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: -10px 0px; 
+    left: -4px;
+} 
+
+.fbNubButton:after { 
+    background-image: url(./images/ZgJHLf6K8Gr.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: 0px -29px; 
+    right: -4px;
+} 
+
+.fbNubButton:hover { 
+    background-color: #f5f6f7; 
+    background-position: 0 -87px; 
+    text-decoration: none;
+} 
+
+.fbNubButton,.fbNubButton:hover { 
+    background-clip: padding-box;
+} 
+
+.fbNubButton:focus:before,.fbNubButton:hover:before { 
+    background-image: url(./images/ZgJHLf6K8Gr.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: 0px 0px;
+} 
+
+.fbNubButton:focus:after,.fbNubButton:hover:after { 
+    background-image: url(./images/ZgJHLf6K8Gr.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: -5px 0px;
+} 
+
+.uiToggleFlyout { 
+    display: none;
+} 
+
+.fbNubFlyout { 
+    bottom: 29px; 
+    box-shadow: 0 1px 1px #0000004d; 
+    position: absolute;
+} 
+
+.fbNubFlyout { 
+    background-clip: padding-box;
+} 
+
+.rNubContainer .fbNubFlyout  { 
+    left: auto; 
+    right: 0;
+} 
+
+._50-v { 
+    float: left; 
+    position: relative;
+} 
+
+.mbl { 
+    margin-bottom: 20px;
+} 
+
+._1v_- { 
+    margin-bottom: 10px; 
+    margin-top: 4px;
+} 
+
+._8it_ ._1v_-  { 
+    color: #606770; 
+    font-family: SFProText-Regular,Segoe UI,Arial; 
+    font-size: 15px; 
+    font-weight: 400; 
+    line-height: 19px;
+} 
+
+._8it_ .uiInterstitialContent > ._1v_-  { 
+    margin-bottom: 20px; 
+    margin-top: 0;
+} 
+
+form { 
+    margin: 0; 
+    padding: 0;
+} 
+
+#pageFooter a  { 
+    text-decoration: none; 
+    white-space: nowrap;
+} 
+
+#pageFooter a:last-child  { 
+    margin-right: 0;
+} 
+
+#pageFooter a:hover { 
+    text-decoration: underline;
+} 
+
+._41ug { 
+    display: inline-block; 
+    padding-right: 14px; 
+    position: relative;
+} 
+
+.accessible_elem  { 
+    clip: rect(1px,1px,1px,1px); 
+    height: 1px; 
+    overflow: hidden; 
+    position: absolute; 
+    white-space: nowrap; 
+    width: 1px;
+} 
+
+.localeSelectorList { 
+    align-items: center; 
+    display: flex; 
+    flex-wrap: wrap;
+} 
+
+ .fbNubFlyout { 
+    bottom: 29px; 
+    box-shadow: 0 1px 1px #0000004d; 
+    position: absolute;
+} 
+
+._4up .fbNubFlyout  { 
+    width: 300px;
+} 
+
+.rfloat { 
+    float: right;
+} 
+
+._ohf { 
+    float: right;
+} 
+
+.fwb { 
+    font-weight: 600;
+} 
+
+._8it_ ._1v_- .fwb  { 
+    font-family: SFProText-Bold,SFProText-Regular,Segoe UI,Arial; 
+    font-weight: 700;
+} 
+
+input { 
+    background-color: #fff; 
+    color: #1c1e21;
+} 
+
+input { 
+    font-family: Helvetica,Arial,sans-serif; 
+    font-size: 12px;
+} 
+
+input  { 
+    font-family: inherit;
+} 
+
+._192s { 
+    margin-bottom: 20px;
+} 
+
+._8it_ ._8iu2  { 
+    box-shadow: 0 0 4px #0000001a,0 0 1px #0000001a; 
+    margin: 0 -16px; 
+    padding: 12px 16px;
+} 
+
+.sp_GPvE0syHYuh { 
+    background-image: url(./images/sQkNqpqx9ne.png); 
+    background-size: auto; 
+    background-repeat: no-repeat; 
+    display: inline-block; 
+    height: 16px; 
+    width: 16px;
+} 
+
+._41ug .img  { 
+    position: absolute; 
+    top: 1px; 
+    vertical-align: middle;
+} 
+
+.sp_GPvE0syHYuh.sx_7d98b4 { 
+    background-position: -21px -35px;
+} 
+
+._4ki._6-j > li  { 
+    padding-left: 10px; 
+    padding-right: 10px;
+} 
+
+._4ki._6-h > li:first-child  { 
+    padding-left: 0;
+} 
+
+._4ki._6-h > li:last-child  { 
+    padding-right: 0;
+} 
+
+.sp_F0whmkP36GN { 
+    background-image: url(./images/ZgJHLf6K8Gr.png); 
+    background-size: auto; 
+    background-repeat: no-repeat; 
+    display: inline-block; 
+    height: 28px; 
+    width: 4px;
+} 
+
+.sp_F0whmkP36GN.sx_9500cd { 
+    width: 16px; 
+    height: 16px; 
+    background-position: 0 -123px;
+} 
+
+._50-v .fbNubButton .fbNubButtonIcon  { 
+    display: inline-block;
+} 
+
+.sp_F0whmkP36GN.sx_2c21c4 { 
+    width: 16px; 
+    height: 16px; 
+    background-position: 0 -106px;
+} 
+
+._50-v .fbNubButton .fbNubButtonIconPressed  { 
+    display: none;
+} 
+
+.fbNubFlyoutInner { 
+    border-bottom: 1px solid rgba(0,0,0,.3);
+} 
+
+._rz3 .fbNubFlyoutInner  { 
+    border-bottom: 0;
+} 
+
+.sp_F0whmkP36GN.sx_4e2260 { 
+    width: 16px; 
+    height: 16px; 
+    background-position: 0 -140px;
+} 
+
+h2 { 
+    color: #1c1e21; 
+    font-size: 13px; 
+    font-weight: 600; 
+    margin: 0; 
+    padding: 0;
+} 
+
+.uiHeader h2  { 
+    color: #162643; 
+    font-size: 16px;
+} 
+
+#facebook ._-kb h2 { 
+    font-family: inherit;
+} 
+
+.uiHeaderPage .uiHeaderActions  { 
+    margin-top: -1px;
+} 
+
+.uiHeader .uiHeaderTitle  { 
+    outline: none;
+} 
+
+.uiHeaderPage .uiHeaderTitle  { 
+    line-height: 20px; 
+    min-height: 20px; 
+    padding-bottom: 2px; 
+    vertical-align: bottom;
+} 
+
+._8it_ ._1v_x h2.uiHeaderTitle  { 
+    color: #1c1e21; 
+    font-family: SFProDisplay-Bold,SFProText-Bold,SFProText-Regular,Segoe UI,Arial; 
+    font-size: 20px; 
+    font-weight: 700; 
+    line-height: 24px; 
+    padding: 0;
+} 
+
+._3ah9 { 
+    color: #616770; 
+    margin-top: 4px;
+} 
+
+._8it_ ._3ah9  { 
+    color: #fa3e3e; 
+    font-size: 13px; 
+    line-height: 17px;
+} 
+
+._8iu0 { 
+    margin-top: 10px;
+} 
+
+._42ft { 
+    cursor: pointer; 
+    display: inline-block; 
+    text-decoration: none; 
+    white-space: nowrap;
+} 
+
+._4jy0 { 
+    border: 1px solid; 
+    border-radius: 2px; 
+    box-sizing: content-box; 
+    font-size: 12px; 
+    -webkit-font-smoothing: antialiased; 
+    font-weight: 700; 
+    justify-content: center; 
+    padding: 0 8px; 
+    position: relative; 
+    text-align: center; 
+    text-shadow: none; 
+    vertical-align: middle;
+} 
+
+._4jy0 { 
+    transition: .2s cubic-bezier(.08,.52,.52,1) background-color,.2s cubic-bezier(.08,.52,.52,1) box-shadow,.2s cubic-bezier(.08,.52,.52,1) transform;
+} 
+
+._517h { 
+    background-color: #f5f6f7; 
+    border-color: #ccd0d5; 
+    color: #4b4f56;
+} 
+
+._517i { 
+    height: 18px; 
+    line-height: 18px;
+} 
+
+._4jy0:before { 
+    content: ""; 
+    display: inline-block; 
+    height: 20px; 
+    vertical-align: middle;
+} 
+
+._42ft:hover { 
+    text-decoration: none;
+} 
+
+._517h:hover { 
+    background-color: #ebedf0;
+} 
+
+i.img u  { 
+    clip: rect(1px,1px,1px,1px); 
+    height: 1px; 
+    left: auto; 
+    overflow: hidden; 
+    position: absolute; 
+    white-space: nowrap; 
+    width: 1px;
+} 
+
+.fbNubFlyoutTitlebar { 
+    border-top-left-radius: 4px; 
+    border-top-right-radius: 4px;
+} 
+
+.fbNubFlyoutTitlebar { 
+    background: #4267b2 url(./images/D47CF9k_yA8.png) repeat-x 0 -29px; 
+    border: 1px solid #083E89; 
+    cursor: pointer; 
+    position: relative;
+} 
+
+.fbNubFlyoutTitlebar { 
+    background-clip: padding-box;
+} 
+
+.fbNubFlyoutTitlebar:before { 
+    background-color: #0000001a; 
+    bottom: -2px; 
+    content: ""; 
+    height: 1px; 
+    left: 0; 
+    position: absolute; 
+    right: 0; 
+    z-index: 1;
+} 
+
+.fbNubFlyoutTitlebar:hover { 
+    background-color: #4267b2; 
+    background-position: 0 0;
+} 
+
+label { 
+    color: #606770; 
+    cursor: default; 
+    font-weight: 600; 
+    vertical-align: middle;
+} 
+
+label { 
+    font-family: Helvetica,Arial,sans-serif; 
+    font-size: 12px;
+} 
+
+._89rd { 
+    direction: ltr; 
+    display: inline-block;
+} 
+
+label  { 
+    font-family: inherit;
+} 
+
+._1w00 { 
+    margin-top: 5px;
+} 
+
+._8it_ ._1w00  { 
+    margin: 0;
+} 
+
+._8it_ ._8iu7  { 
+    color: #1877f2; 
+    font-family: SFProText-Semibold,Segoe UI,Arial; 
+    font-size: .9375rem; 
+    line-height: 36px;
+} 
+
+._4jy4 { 
+    line-height: 26px; 
+    padding: 0 10px;
+} 
+
+._8it_ ._8iu3  { 
+    background-color: #ebedf0; 
+    border: none; 
+    border-radius: 6px; 
+    color: #1c1e21; 
+    font-size: .9375rem; 
+    font-weight: 600; 
+    height: 36px; 
+    line-height: 36px; 
+    overflow: hidden; 
+    padding-left: 12px; 
+    padding-right: 12px;
+} 
+
+._8it_ ._8iu3  { 
+    font-family: SFProText-Semibold,Segoe UI,Arial;
+} 
+
+._8it_ ._8iu3::after { 
+    content: ""; 
+    display: inline-block; 
+    height: 36px; 
+    left: 0; 
+    position: absolute; 
+    right: 0; 
+    top: 0; 
+    vertical-align: middle;
+} 
+
+._8it_ ._8iu3:hover::after { 
+    background-color: #73819626;
+} 
+
+button { 
+    font-family: Helvetica,Arial,sans-serif; 
+    font-size: 12px;
+} 
+
+button { 
+    margin: 0;
+} 
+
+._42fr { 
+    cursor: default;
+} 
+
+.mls { 
+    margin-left: 5px;
+} 
+
+._4jy1 { 
+    color: #fff;
+} 
+
+._4jy1 { 
+    background-color: #4267b2; 
+    border-color: #4267b2;
+} 
+
+._42ft + ._42ft  { 
+    margin-left: 4px;
+} 
+
+._4jy1._42fr { 
+    background-color: #9cb4d8; 
+    border-color: #9cb4d8;
+} 
+
+._8it_ ._8iu3._8iu6  { 
+    background-color: #1877f2; 
+    color: #fff; 
+    padding-left: 40px; 
+    padding-right: 40px;
+} 
+
+._8it_ ._8iu3._42fr  { 
+    background-color: #ebedf0; 
+    color: #bec3c9;
+} 
+
+._8it_ ._8iu2 ._8iu3 + ._8iu3  { 
+    margin-left: 8px;
+} 
+
+#facebook ._-kb button { 
+    font-family: inherit;
+} 
+
+._4jy1:hover { 
+    background-color: #365899; 
+    border-color: #365899;
+} 
+
+._8it_ ._8iu3._8iu6:hover::after { 
+    background-color: #091e4226;
+} 
+
+._8it_ ._8iu3._42fr._42fr:hover::after { 
+    background: none; 
+    display: none;
+} 
+
+.sp_GPvE0syHYuh.sx_8e0301 { 
+    width: 12px; 
+    height: 12px; 
+    background-position: -83px -35px;
+} 
+
+._4jy0 .img  { 
+    bottom: 1px; 
+    position: relative; 
+    vertical-align: middle;
+} 
+
+._5upp { 
+    background-color: transparent; 
+    border: 0 none; 
+    cursor: pointer; 
+    font-size: 0!important; 
+    overflow: hidden; 
+    padding: 0; 
+    vertical-align: middle;
+} 
+
+._2dv8 { 
+    background-image: url(./images/ZgJHLf6K8Gr.png); 
+    background-repeat: no-repeat; 
+    background-size: auto; 
+    background-position: 0px -170px; 
+    float: right; 
+    height: 12px; 
+    margin: 6px 6px 0 0; 
+    width: 12px;
+} 
+
+ .fbNubFlyoutTitlebar { 
+    border-top-left-radius: 4px; 
+    border-top-right-radius: 4px;
+} 
+
+ .fbNubFlyoutTitlebar { 
+    background: #4267b2 url(./images/D47CF9k_yA8.png) repeat-x 0 -29px; 
+    border: 1px solid #083E89; 
+    cursor: pointer; 
+    position: relative;
+} 
+
+.fbNubFlyoutTitlebar .titlebarLabel  { 
+    color: #fff; 
+    font-weight: 700; 
+    line-height: 18px; 
+    padding: 3px 7px 4px;
+} 
+
+.fbNubFlyoutBody { 
+    background-color: #fff; 
+    box-sizing: border-box;
+} 
+
+.fbNubFlyoutBody { 
+    box-sizing: border-box; 
+    overflow-x: hidden; 
+    overflow-y: auto; 
+    position: relative; 
+    width: 100%;
+} 
+
+.fbNubFlyoutBody { 
+    background-clip: padding-box;
+} 
+
+._rz3 .fbNubFlyoutBody  { 
+    border-bottom: 0;
+} 
+
+._2qyq { 
+    vertical-align: middle;
+} 
+
+._8it_ ._2qyq  { 
+    color: #8d949e; 
+    font-size: 13px; 
+    line-height: 58px; 
+    padding-left: 12px; 
+    position: absolute; 
+    z-index: 1;
+} 
+
+._8it_ ._8iu4 ._2qyq  { 
+    font-family: SFProText-Regular,Segoe UI,Arial; 
+    font-weight: 400;
+} 
+
+._8n2n { 
+    background-color: #fff; 
+    color: #1c1e21; 
+    position: relative;
+} 
+
+._rz3 .fbNubFlyoutBodyContent  { 
+    min-height: 150px; 
+    width: 320px;
+} 
+
+label input  { 
+    font-weight: 400;
+} 
+
+.inputtext { 
+    -webkit-appearance: none; 
+    border: 1px solid #CCD0D5; 
+    border-radius: 0; 
+    margin: 0; 
+    padding: 3px;
+} 
+
+.inputtext { 
+    padding-bottom: 4px;
+} 
+
+._8n2n ._8n1_  { 
+    background-color: transparent; 
+    border: 1px solid #CCD0D5; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+    color: #1c1e21; 
+    font-size: 16px; 
+    font-weight: 400; 
+    line-height: 1.25; 
+    padding: 26px 16px 10px; 
+    text-align: inherit; 
+    width: 100%;
+} 
+
+._8n2n ._9c54  { 
+    margin-right: 10px;
+} 
+
+._8na1 ._8n1_  { 
+    padding-bottom: 18px; 
+    padding-top: 18px;
+} 
+
+._8it_ ._8n2n ._8n1_  { 
+    padding-left: 40px; 
+    padding-right: 40px;
+} 
+
+._4up .xmode_row_last  { 
+    border-top: 1px solid #FFFFFF; 
+    line-height: 15px; 
+    margin: 0 10px; 
+    padding: 5px 0 10px;
+} 
+
+
+/* These were inline style tags. Uses id+class to override almost everything */
+#u_d_g_x6.style-f2Sji {  
+   overscroll-behavior: contain;  
+}  
+#u_d_j_zS.style-fo2fK {  
+   overscroll-behavior: contain;  
+}  
+#style-CxpEZ.style-CxpEZ {  
+   top: -2px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-Jckjh.style-Jckjh {  
+   top: -2px;  
+    left: 3423px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-Mw4Xi.style-Mw4Xi {  
+   top: 56px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-sET9f.style-sET9f {  
+   top: -2px;  
+    left: -2px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-s41LT.style-s41LT {  
+   top: -2px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-IQYt9.style-IQYt9 {  
+   top: -2px;  
+    left: 3423px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-Qkx2D.style-Qkx2D {  
+   top: 787px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-WNXoo.style-WNXoo {  
+   top: -2px;  
+    left: -2px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-b7onX.style-b7onX {  
+   top: 0px;  
+    left: 0px;  
+    position: absolute;  
+}  
+#snipcss-kiwi.style-2DB9B {  
+   left: 3328px;  
+    top: 0px;  
+}  
+/* These were inline style tags. Uses id+class to override almost everything */
+#u_d_g_x6.style-xmkmM {  
+   overscroll-behavior: contain;  
+}  
+#u_d_j_zS.style-1V6Tc {  
+   overscroll-behavior: contain;  
+}  
+#style-RnvdD.style-RnvdD {  
+   top: -2px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-1p6PV.style-1p6PV {  
+   top: -2px;  
+    left: 3423px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-efawH.style-efawH {  
+   top: 56px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-syQzF.style-syQzF {  
+   top: -2px;  
+    left: -2px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-jgqUO.style-jgqUO {  
+   top: -2px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-OE6lU.style-OE6lU {  
+   top: -2px;  
+    left: 3423px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-iw6Jr.style-iw6Jr {  
+   top: 787px;  
+    left: 0px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-z36G6.style-z36G6 {  
+   top: -2px;  
+    left: -2px;  
+    height: 0px;  
+    width: 0px;  
+}  
+#style-sFa9n.style-sFa9n {  
+   top: 0px;  
+    left: 0px;  
+    position: absolute;  
+}  
+#snipcss-kiwi.style-L82ZY {  
+   left: 3328px;  
+    top: 0px;  
+}  

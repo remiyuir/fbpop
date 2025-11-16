@@ -1,0 +1,123 @@
+/* Responsive overrides — add after snipped.css */
+
+/* Base fluid layout adjustments */
+.fbx #globalContainer {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 981px; /* preserves desktop max */
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.UIFullPage_Container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 940px;
+  padding: 20px 12px 0;
+}
+
+#pageFooter {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+/* Make interstitials and modals scale down */
+.uiInterstitial,
+.uiInterstitialLarge,
+._8it_ .uiInterstitial {
+  width: 100%;
+  max-width: 500px; /* keep original on desktop */
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+/* Responsive images and .img icons */
+img, .img, i.img, .sp_5ydWJvC2g0d {
+  max-width: 100%;
+  height: auto;
+  width: auto; /* allow icons to shrink */
+}
+
+/* Buttons and action area: stack on small screens */
+.rfloat {
+  float: right;
+}
+@media (max-width: 768px) {
+  .rfloat {
+    float: none !important;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: stretch;
+  }
+  .rfloat a,
+  .rfloat button {
+    flex: 1 1 auto;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  /* Reduce header padding and logo size */
+  ._9hsw {
+    padding: 0 8px;
+    height: auto;
+    align-items: center;
+  }
+  ._9hsw ._9hsx {
+    height: 32px !important;
+    width: 32px !important;
+    background-size: cover;
+  }
+
+  /* Make fixed-position small boxes behave */
+  .fbNubFlyout,
+  ._48gf,
+  .fbDockWrapper {
+    left: auto;
+    right: 10px;
+    max-width: 90%;
+  }
+}
+
+/* Small phones tweaks */
+@media (max-width: 420px) {
+  body {
+    font-size: 13px; /* slightly larger/readable on small screens */
+  }
+  .UIFullPage_Container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  ._8it_ ._8iu3,
+  ._4jy4 {
+    font-size: 0.95rem;
+    line-height: 1.2;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  h2.uiHeaderTitle, ._8it_ ._1v_x h2.uiHeaderTitle {
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  /* Make form footer buttons full-width stacked (last resort) */
+  .rfloat {
+    flex-direction: column;
+  }
+  .rfloat a,
+  .rfloat button {
+    width: 100%;
+  }
+}
+
+/* Generic helper: ensure any element with a fixed width in px can shrink */
+* {
+  max-width: 100%;
+  box-sizing: border-box;
+}

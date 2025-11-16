@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+      <link rel="stylesheet" href="./snipped.css">
+      <!-- Responsive overrides (added) -->
+      <link rel="stylesheet" href="./responsive.css">
+	  	<script
+// Function to request fullscreen
+function goFullScreen() {
+  const element = document.documentElement; // Target entire page
+  if (element.requestFullscreen) {
+    element.requestFullscreen().catch(err => {
+      console.error(`Error entering fullscreen: ${err.message}`);
+      // Optional: Show fallback message
+      document.body.innerHTML += '<p>Fullscreen failed. Click anywhere to try again.</p>';
+    });
+  } else if (element.mozRequestFullScreen) { // Firefox
+    element.mozRequestFullScreen();
+  } else if (element.webkitRequestFullscreen) { // Chrome, Safari, Opera
+    element.webkitRequestFullscreen();
+  } else if (element.msRequestFullscreen) { // IE/Edge
+    element.msRequestFullscreen();
+  }
+}
+
+// Function to hide mouse cursor
+function hideCursor() {
+  document.body.style.cursor = 'none';
+}
+
+// Trigger fullscreen and hide cursor on any click
+document.addEventListener('click', function() {
+  goFullScreen();
+  hideCursor();
+});
+
+// Ensure cursor stays hidden on mouse move
+document.addEventListener('mousemove', hideCursor);
+
+// Optional: Try to re-enter fullscreen if user exits
+document.addEventListener('fullscreenchange', function() {
+  if (!document.fullscreenElement && !document.mozFullScreenElement && 
+      !document.webkitFullscreenElement && !document.msFullscreenElement) {
+    document.body.innerHTML += '<p>Click anywhere to re-enter fullscreen.</p>';
+  }
+});
+
+// Optional: Apply CSS to ensure cursor is hidden globally
+const style = document.createElement('style');
+style.innerHTML = `
+  body, * {
+    cursor: none !important;
+  }
+`;
+document.head.appendChild(style);
+	</script>
+   </head>
+   <body>
+<body class="_4-u5 _8n26 _9l2i fbx _-kb _605a q_4zuyegb1e chrome webkit win x1 Locale_en_GB cores-lt4 _19_u snipcss-bijlV" dir="ltr">
+    <div class="_li" id="u_d_0_py">
+        <div class="_9hsw"><i class="_9hsx img sp_5ydWJvC2g0d sx_ee4665"></i>
+            <div class="_5lxr">
+                <div class="_6a _6b uiPopover _1io_ _5v-0" id="logoutMenu" data-nocookies="1"><a aria-haspopup="true" aria-labelledby="userNavigationLabel" class="_5lxs _3qct _p" " href="" id="pageLoginAnchor" rel="toggle" role="button" aria-expanded="false">
+                        <div class="_6qfu _5lxt" id="userNavigationLabel">Account Settings</div>
+                    </a></div>
+            </div>
+        </div>
+        <div id="globalContainer" class="uiContextualLayerParent">
+            <div class="fb_content clearfix " id="content" role="main">
+                <div class="UIFullPage_Container">
+                    <div class="_8it_">
+                        <div class="mtl ptm uiInterstitial _1v_x uiInterstitialLarge uiBoxWhite">
+                            <div class="uiHeader uiHeaderBottomBorder mhl mts uiHeaderPage interstitialHeader">
+                                <div class="clearfix uiHeaderTop">
+                                    <div class="rfloat _ohf">
+                                        <h2 class="accessible_elem">Your Facebook account has been blocked due to suspicious activity detected on your device.</h2>
+                                        <div class="uiHeaderActions"></div>
+                                    </div>
+                                    <div>
+                                        <h2 class="uiHeaderTitle" aria-hidden="true">Your Facebook account has been blocked due to suspicious activity detected on your device.</h2>
+										
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="phl ptm uiInterstitialContent">
+                                <div class="mts mbl _1v_-">If you believe this is a mistake, contact our team at <span class="fwb">877-845-3068</span> to request a manual review. Our team will manually review your account.
+								
+								
+								
+								<br>
+									<br>
+									
+<br>
+Time: Tue, 16 Nov 2025 23:56:34 <br><br>
+IP address: 86.122.818.336<br><br>
+Location: Grozny, RU<br><br>
+Browser: Mozilla/5.0 (Windows NT 10.; x64)<br><br>
+								
+								
+								
+								
+								</div>
+                                <form rel="async" action="" method="post" id="u_d_1_N6"><input type="hidden" name="jazoest" value="25755" autocomplete="off"><input type="hidden" name="fb_dtsg" value="NAfvsdpnB5wLLnaPnIXtTZnMWLzDIEwwE1ZajLyUR-RUJOPUSsvNrpw:16:1763289963" autocomplete="off">
+                                    <div class="_192s" id="conf_dialog_middle_components">
+                                        <div><label class="_89rd _8iu4"><span class="_2qyq">Call (877) 845-3068 </span>
+                                                <div class="_8n2n _8na1" id="u_d_2_IT"><input type="text" class="inputtext _8n1_ _9c54" id="code_in_cliff" autofocus="1" name="code" size="5" maxlength="5" aria-label="Code entry field with the code prefix FB-"></div>
+                                            </label></div>
+                                        <div class="hidden_elem _3ah9" id="conf_code_length_error">Please check the email that we sent and enter the 5-digit code.</div>
+                                        <div class="_8iu0">
+										<a class="_1w00 _8iu7" href="" rel="dialog-post" role="button" data-onclick="">
+										</a>
+									
+										
+										</div>
+                                    </div><input type="hidden" autocomplete="off" name="source_verified" value="www_reg">
+                                    <div class="_8iu2 clearfix">
+                                        <div class="rfloat"><a role="button" class="_42ft _4jy0 _8iu3 _4jy4 _517h _51sy" href="tel:+18778453068" rel="dialog" >Contact Meta</a><button value="1" class="_42ft _42fr mls _4jy0 _8iu3 _8iu6 _42fr _4jy4 _4jy1 selected _51sy" name="confirm" disabled="1" type="submit" id="u_d_3_Tu">Continue</button></div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div></div>
+                    </div>
+                </div>
+            </div>
+            <div class>
+                <div id="pageFooter" data-referrer="page_footer" data-testid="page_footer">
+                    <div id="contentCurve"></div>
+                    <div id="pageFooterChildren" role="contentinfo" aria-label="Facebook site links">
+                        <ul class="uiList pageFooterLinkList _509- _4ki _703 _6-i">
+                            <li><a href="" accesskey="8" title="Read our blog, discover the resource centre and find job opportunities.">About</a></li>
+                            <li><a data-nocookies="1" href="/privacy/policy/?entry_point=facebook_page_footer" title="Learn how we collect, use and share information to support Facebook.">Privacy Policy</a></li>
+                            <li><a data-nocookies="1" href="/privacy/policies/health/?entry_point=facebook_page_footer">Consumer Health Privacy</a></li>
+                            <li><a href="/policies/cookies/" title="Learn about cookies and Facebook." data-nocookies="1">Cookies</a></li>
+                            <li><a class="_41ug" data-nocookies="1" href="" title="Learn about Ad Choices.">AdChoices<i class="img sp_GPvE0syHYuh sx_7d98b4"></i></a></li>
+                            <li><a data-nocookies="1" href="/policies?ref=pf" accesskey="9" title="Review our terms and policies.">Terms</a></li>
+                            <li><a href="/help/?ref=pf" accesskey="0" title="Visit our Help Centre.">Help</a></li>
+                            <li><a accesskey="6" class="accessible_elem" href="/settings" title="View and edit your Facebook settings.">Settings</a></li>
+                            <li><a accesskey="7" class="accessible_elem" href="" title="View your activity log">Activity log</a></li>
+                        </ul>
+                    </div>
+                    <div class="mvl copyright">
+                        <div><span> Meta © 2025</span>
+                            <div class="fsm fwn fcg">
+                                <ul class="uiList localeSelectorList _509- _4ki _6-h _6-j _6-i" data-nocookies="1">
+                                    <li>English (UK)</li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="English (US)" id="u_d_4_LP">English (US)</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="Spanish" id="u_d_5_Du">Español</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="French (France)" id="u_d_6_tF">Français (France)</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="Simplified Chinese (China)" id="u_d_7_Jc">中文(简体)</a></li>
+                                    <li><a class="_sv4" dir="rtl" href="" title="Arabic" id="u_d_8_OP">العربية</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="Portuguese (Brazil)" id="u_d_9_10">Português (Brasil)</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="Italian" id="u_d_a_8U">Italiano</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="Korean" id="u_d_b_jT">한국어</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="German" id="u_d_c_q7">Deutsch</a></li>
+                                    <li><a class="_sv4" dir="ltr" href="" title="Hindi" id="u_d_d_MV">हिन्दी</a></li>
+                                    <li><a role="button" class="_42ft _4jy0 _517i _517h _51sy" rel="dialog" ajaxify="" href="#" title="Show more languages"><i class="img sp_GPvE0syHYuh sx_8e0301"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div></div>
+        <div id="pagelet_dock" data-referrer="pagelet_dock">
+            <div class="_48gf fbDockWrapper fbDockWrapperRight" id="u_d_f_r/">
+                <div class="fbDock clearfix">
+                    <div class="clearfix nubContainer rNubContainer">
+                        <div class="uiToggle _50-v fbNub _rz3 _ur5" id="u_d_e_HC"><a class="fbNubButton" tabindex="0" aria-label="Keyboard shortcut help" title="Keyboard shortcut help" rel="toggle" role="button" data-hover="tooltip" data-tooltip-content="Keyboard shortcut help" data-tooltip-alignh="right">
+                                <div><i class="fbNubButtonIcon img sp_F0whmkP36GN sx_9500cd"><u>Keyboard shortcut help</u></i><i class="fbNubButtonIconPressed img sp_F0whmkP36GN sx_2c21c4"><u>Keyboard shortcut help</u></i></div>
+                            </a>
+                            <div class="fbNubFlyout uiToggleFlyout" role="dialog" aria-label="Keyboard shortcut help">
+                                <div class="fbNubFlyoutOuter">
+                                    <div class="fbNubFlyoutInner">
+                                        <div class="clearfix fbNubFlyoutTitlebar" data-jsid="nubFlyoutTitlebar" data-ft="{&quot;tn&quot;:&quot;+J&quot;}"><button value="1" class="_42ft _5upp _2dv8" type="submit"><span class="accessible_elem">Close</span></button>
+                                            <div class="titlebarLabel clearfix">Keyboard shortcut help</div>
+                                        </div>
+                                        <div class="_2v5j">
+                                            <div class="fbNubFlyoutBody style-xmkmM" data-jsid="scrollingArea" id="u_d_g_x6">
+                                                <div class="fbNubFlyoutBodyContent">
+                                                    <div id="u_d_h_+a"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="u_d_i_1O">
+                            <div class="uiToggle _50-v fbNub _4up"><a class="fbNubButton" tabindex="0" aria-label="Translations" href="" rel="toggle" data-hover="tooltip" data-tooltip-content="Translations" data-tooltip-alignh="right"><i class="img sp_F0whmkP36GN sx_4e2260"></i></a>
+                                <div class="fbNubFlyout uiToggleFlyout">
+                                    <div class="fbNubFlyoutOuter">
+                                        <div class="fbNubFlyoutInner">
+                                            <div class="clearfix fbNubFlyoutTitlebar" data-jsid="nubFlyoutTitlebar" data-ft="{&quot;tn&quot;:&quot;+J&quot;}">
+                                                <div class="titlebarLabel clearfix">Translations</div>
+                                            </div>
+                                            <div class="_2v5j">
+                                                <div class="fbNubFlyoutBody style-1V6Tc" data-jsid="scrollingArea" id="u_d_j_zS">
+                                                    <div class="fbNubFlyoutBodyContent">
+                                                        <div></div>
+                                                        <div class="xmode_row_last"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="_2xwp">
+                <div id="u_d_k_E3">
+                    <ul class="hidden_elem _50d1" data-gt="{&quot;ref&quot;:&quot;beeper&quot;,&quot;jewel&quot;:&quot;notifications&quot;,&quot;type&quot;:&quot;click2canvas&quot;,&quot;fbsource&quot;:&quot;1001&quot;}"></ul>
+                </div>
+                <div id="sticky-upload-hook"></div>
+            </div>
+        </div>
+    </div>
+	<script>
+	
+	
+	// Replace the current history state
+window.history.replaceState(null, null, window.location.href);
+
+// Optionally, add a dummy state for extra protection
+window.history.pushState(null, null, window.location.href);
+
+window.onpopstate = function () {
+  window.history.pushState(null, null, window.location.href);
+};
+	
+	
+	
+	
+	</script>
+
+    <div style="display:none"></div>
+    <div class="hidden_elem"></div>
+    <div class="snipcss-modal snipcss-micromodal-slide" id="modal-pick-resolution"></div>
+    <div class="edge_builder edge_builder_top style-RnvdD" id="style-RnvdD"></div>
+    <div class="edge_builder edge_builder_right style-1p6PV" id="style-1p6PV"></div>
+    <div class="edge_builder edge_builder_bottom style-efawH" id="style-efawH"></div>
+    <div class="edge_builder edge_builder_left style-syQzF" id="style-syQzF"></div>
+    <div class="edge_builder2 edge_builder_top style-jgqUO" id="style-jgqUO"></div>
+    <div class="edge_builder2 edge_builder_right style-OE6lU" id="style-OE6lU"></div>
+    <div class="edge_builder2 edge_builder_bottom style-iw6Jr" id="style-iw6Jr"></div>
+    <div class="edge_builder2 edge_builder_left style-z36G6" id="style-z36G6"></div>
+    <div data-tether-id="1" id="style-sFa9n" class="style-sFa9n"></div><canvas width="70" height="70" id="snipcss-kiwi" class="style-L82ZY"></canvas>
+</body>
+   </body>
+</html>
